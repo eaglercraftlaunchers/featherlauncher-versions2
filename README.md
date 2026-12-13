@@ -28,3 +28,12 @@ Each folder holds one single-file offline build at `<folder>/index.html`. Source
 | `rd-132211-offline` | 1 MB |
 | `rd-132328-offline` | 1 MB |
 | `aero-1.12.2` | 21 MB — Aero Client v1.0.7 (Eaglercraft 1.12.2, JS); auto-join added. Reads the launcher username and skin from `_eaglercraft_1.12.p` on its own |
+| `aura-1.12.2` | 33 MB — Aura Client (Eaglercraft 1.12.2); auto-join added |
+| `stratus-1.12.2` | 25 MB — Stratus Client (Eaglercraft 1.12.2, WASM-GC); auto-join added |
+| `kozmo-1.12.2` | 45 MB — Kozmo Client (Eaglercraft 1.12.2); auto-join added |
+| `myven-1.8.8` | 68 MB — Myven Client (EaglercraftX 1.8.8, WASM-GC); auto-join added |
+| `precision-1.8.8` | 28 MB — Precision Client 1.0.0 (EaglercraftX 1.8.8); auto-join and launcher username (`/*feather-profile-pc*/`) added |
+| `huzzium-1.8.8` | 13 MB — Huzzium Client (EaglercraftX 1.8.8, WASM-GC); auto-join added |
+| `eclipse-1.8.8` | 18 MB — Eclipse Client PvP Edition (EaglercraftX 1.8.8, JS); auto-join added |
+
+All of these except Precision read the profile FeatherLauncher's Skins page writes (`_eaglercraftX.p` / `_eaglercraft_1.12.p`), so they get the launcher username and skin by themselves.
