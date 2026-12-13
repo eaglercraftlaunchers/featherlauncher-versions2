@@ -27,3 +27,4 @@ Each folder holds one single-file offline build at `<folder>/index.html`. Source
 | `indev-20100214` | 17 MB |
 | `rd-132211-offline` | 1 MB |
 | `rd-132328-offline` | 1 MB |
+| `aero-1.12.2` | 21 MB — Aero Client v1.0.7 (Eaglercraft 1.12.2, JS); auto-join added. Reads the launcher username and skin from `_eaglercraft_1.12.p` on its own |
