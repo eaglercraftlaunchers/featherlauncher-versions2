@@ -28,6 +28,7 @@ Each folder holds one single-file offline build at `<folder>/index.html`. Source
 | `rd-132211-offline` | 1 MB |
 | `rd-132328-offline` | 1 MB |
 | `aero-1.12.2` | 21 MB — Aero Client v1.0.7 (Eaglercraft 1.12.2, JS); auto-join added. Reads the launcher username and skin from `_eaglercraft_1.12.p` on its own |
+| `aero-1.21.1` | 105 MB (147 MB page, stored gzipped in 3 parts and unpacked in the browser) — Aero 1.21.1: Minecraft 1.21.1 with NeoForge and Create Aeronautics, Create Big Cannons and 15 more Create mods built in (IdeunClient). Made by FeatherLauncher's `scripts/split-big-client-gz.py`; `/*feather-profile-aero*/` (`scripts/add-profile-sync-aero.py`) gives it the launcher username and skin |
 | `aura-1.12.2` | 33 MB — Aura Client (Eaglercraft 1.12.2); auto-join added |
 | `stratus-1.12.2` | 25 MB — Stratus Client (Eaglercraft 1.12.2, WASM-GC); auto-join added |
 | `kozmo-1.12.2` | 45 MB — Kozmo Client (Eaglercraft 1.12.2); auto-join added |
